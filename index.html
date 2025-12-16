@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextDirex Solutions - GIS, Software & Trade Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1e40af',
+                        secondary: '#0f766e',
+                        accent: '#7c3aed',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="text-2xl font-bold text-primary">
+                    <span class="text-accent">Next</span>Direx
+                </div>
+                
+                <!-- Mobile menu button -->
+                <button id="mobile-menu-button" class="lg:hidden text-gray-700">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+                
+                <!-- Desktop menu -->
+                <div class="hidden lg:flex space-x-8">
+                    <a href="#home" class="text-primary font-medium hover:text-accent transition">Home</a>
+                    <a href="#about" class="text-gray-700 font-medium hover:text-accent transition">About Us</a>
+                    <a href="#services" class="text-gray-700 font-medium hover:text-accent transition">What We Offer</a>
+                    <a href="#contact" class="text-gray-700 font-medium hover:text-accent transition">Contact Us</a>
+                </div>
+            </div>
+            
+            <!-- Mobile menu -->
+            <div id="mobile-menu" class="hidden lg:hidden bg-white py-4 border-t">
+                <div class="flex flex-col space-y-4">
+                    <a href="#home" class="text-primary font-medium hover:text-accent transition">Home</a>
+                    <a href="#about" class="text-gray-700 font-medium hover:text-accent transition">About Us</a>
+                    <a href="#services" class="text-gray-700 font-medium hover:text-accent transition">What We Offer</a>
+                    <a href="#contact" class="text-gray-700 font-medium hover:text-accent transition">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="bg-gradient-to-r from-blue-50 to-teal-50 py-16 md:py-24">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+                    Empowering Your Business with <span class="text-primary">GIS Intelligence</span>, 
+                    <span class="text-secondary">Custom Software</span>, and 
+                    <span class="text-accent">Global Trade</span>
+                </h1>
+                <p class="text-xl text-gray-700 mb-10 max-w-3xl mx-auto">
+                    Delivering expert GIS services, Software Solutions and Trade Services to support your business growth and success.
+                </p>
+                <a href="#contact" class="bg-primary hover:bg-blue-800 text-white font-medium py-3 px-8 rounded-lg transition duration-300 inline-block">
+                    Get In Touch
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Explore Our Services</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Comprehensive solutions tailored to your business needs</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- GIS Services -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 hover:shadow-xl transition duration-300">
+                    <div class="h-48 bg-gradient-to-r from-blue-100 to-blue-200 flex items-center justify-center">
+                        <i class="fas fa-map-marked-alt text-6xl text-primary opacity-80"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">GIS Services</h3>
+                        <p class="text-gray-600 mb-4">
+                            Providing GIS data services, custom maps, interactive web mapping, spatial analysis, and tailored GIS applications.
+                        </p>
+                        <a href="#services" class="text-primary font-medium hover:text-accent transition inline-flex items-center">
+                            Read More <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Software Solutions -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 hover:shadow-xl transition duration-300">
+                    <div class="h-48 bg-gradient-to-r from-purple-100 to-purple-200 flex items-center justify-center">
+                        <i class="fas fa-laptop-code text-6xl text-accent opacity-80"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Software Solutions</h3>
+                        <p class="text-gray-600 mb-4">
+                            Delivering custom web and mobile development, system integration, database management, UI/UX design, cloud solutions, and AI-powered applications.
+                        </p>
+                        <a href="#services" class="text-primary font-medium hover:text-accent transition inline-flex items-center">
+                            Read More <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Trade Services -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 hover:shadow-xl transition duration-300">
+                    <div class="h-48 bg-gradient-to-r from-teal-100 to-teal-200 flex items-center justify-center">
+                        <i class="fas fa-globe-americas text-6xl text-secondary opacity-80"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Trade Services</h3>
+                        <p class="text-gray-600 mb-4">
+                            Offering reliable trade solutions from Canadian sourcing to export support and supply chain management, ensuring seamless operations and strong partnerships.
+                        </p>
+                        <a href="#services" class="text-primary font-medium hover:text-accent transition inline-flex items-center">
+                            Read More <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">About Us</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">Learn more about NextDirex Solutions and our mission</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Who We Are</h3>
+                    <p class="text-gray-700 mb-6">
+                        NextDirex Solutions, based in Calgary, Alberta, delivers innovative and client-focused services across Canada and around the world. We specialize in GIS services and custom software development, and we also provide reliable trade support.
+                    </p>
+                    
+                    <h4 class="text-xl font-bold text-gray-900 mb-4">Industries We Serve</h4>
+                    <p class="text-gray-700 mb-6">
+                        We primarily serve the mining industry, and we also support tourism, agriculture and other sectors. Our trade services focus on agricultural crops and fertilizers.
+                    </p>
+                    
+                    <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-primary">
+                        <h4 class="text-xl font-bold text-gray-900 mb-2">Our Mission</h4>
+                        <p class="text-gray-700">
+                            To help companies overcome their business challenges by providing simple, actionable solutions that enable them to move forward with confidence.
+                        </p>
+                    </div>
+                </div>
+                
+                <div>
+                    <div class="bg-white rounded-xl shadow-lg p-8">
+                        <h4 class="text-xl font-bold text-gray-900 mb-6">Our Team</h4>
+                        <p class="text-gray-700 mb-6">
+                            Our team consists of highly skilled solutions experts who deliver services efficiently, effectively, and customized to meet your business needs. Founded in 2025, NextDirex Solutions brings decades of combined experience from our team's previous roles.
+                        </p>
+                        
+                        <div class="mb-6">
+                            <h5 class="font-bold text-gray-900 mb-2">Leadership Experience</h5>
+                            <p class="text-gray-700">
+                                The team includes four leadership roles overseeing GIS services, software development, geospatial development and trader relations. Each leader brings over 20 years of hands-on experience across our core service areas.
+                            </p>
+                        </div>
+                        
+                        <div class="bg-gradient-to-r from-primary/10 to-secondary/10 p-5 rounded-lg">
+                            <h5 class="font-bold text-gray-900 mb-2">Our Impact</h5>
+                            <p class="text-gray-700">
+                                Over the years, we have supported numerous clients across Canada in the mining industry by providing GIS services and developing custom software and mapping applications.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Details -->
+    <section id="services" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">What We Offer</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">Comprehensive solutions across three key service areas</p>
+            </div>
+            
+            <!-- GIS Services -->
+            <div class="mb-16">
+                <div class="flex items-center mb-8">
+                    <div class="bg-primary text-white p-3 rounded-lg mr-4">
+                        <i class="fas fa-map text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900">GIS Services</h3>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-gray-50 p-6 rounded-lg border border-gray-200">
+                        <h4 class="text-xl font-bold text-gray-900 mb-3">GIS Data Services</h4>
+                        <ul class="text-gray-700 space-y-2">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-primary mt-1 mr-2"></i>
+                                <span>Data Acquisition from GPS, Remote Sensing</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-primary mt-1 mr-2"></i>
+                                <span>Data Processing & Transformation</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-primary mt-1 mr-2"></i>
+                                <span>Data Integration & Quality Control</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-gray-50 p-6 rounded-lg border border-gray-200">
+                        <h4 class="text-xl font-bold text-gray-900 mb-3">GIS Data Visualization</h4>
+                        <ul class="text-gray-700 space-y-2">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-primary mt-1 mr-2"></i>
+                                <span>Custom map production (print & digital)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-primary mt-1 mr-2"></i>
+                                <span>Interactive Web Map Development</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-gray-50 p-6 rounded-lg border border-gray-200">
+                        <h4 class="text-xl font-bold text-gray-900 mb-3">Advanced GIS Solutions</h4>
+                        <ul class="text-gray-700 space-y-2">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-primary mt-1 mr-2"></i>
+                                <span>Spatial Analysis & Modelling</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-primary mt-1 mr-2"></i>
+                                <span>Industry-Specific GIS Applications</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-primary mt-1 mr-2"></i>
+                                <span>Tailored solutions for mining sector</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Software Solutions -->
+            <div class="mb-16">
+                <div class="flex items-center mb-8">
+                    <div class="bg-accent text-white p-3 rounded-lg mr-4">
+                        <i class="fas fa-code text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900">Software Solutions</h3>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-gray-50 p-6 rounded-lg border border-gray-200">
+                        <h4 class="text-xl font-bold text-gray-900 mb-3">Development</h4>
+                        <ul class="text-gray-700 space-y-2">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-2"></i>
+                                <span>Custom Web & Mobile Development</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-2"></i>
+                                <span>System Integration</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-2"></i>
+                                <span>Database Design & Management</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-2"></i>
+                                <span>UI/UX Design</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-gray-50 p-6 rounded-lg border border-gray-200">
+                        <h4 class="text-xl font-bold text-gray-900 mb-3">Infrastructure</h4>
+                        <ul class="text-gray-700 space-y-2">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-2"></i>
+                                <span>Cloud Solutions & Hosting</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-2"></i>
+                                <span>API Development & Integration</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-2"></i>
+                                <span>Software Maintenance & Support</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-gray-50 p-6 rounded-lg border border-gray-200">
+                        <h4 class="text-xl font-bold text-gray-900 mb-3">Quality & Innovation</h4>
+                        <ul class="text-gray-700 space-y-2">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-2"></i>
+                                <span>Quality Assurance & Testing</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-2"></i>
+                                <span>AI Solutions & Data Mining</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-2"></i>
+                                <span>Natural Language Processing</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Trade Services -->
+            <div>
+                <div class="flex items-center mb-8">
+                    <div class="bg-secondary text-white p-3 rounded-lg mr-4">
+                        <i class="fas fa-shipping-fast text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900">Trade Services</h3>
+                </div>
+                
+                <div class="bg-gradient-to-r from-teal-50 to-blue-50 p-8 rounded-xl border border-teal-100">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="text-xl font-bold text-gray-900 mb-4">Global Trade Solutions</h4>
+                            <p class="text-gray-700 mb-6">
+                                We offer reliable trade solutions that help businesses reach global markets. Our Trade Services handle agri-fertilizers and agri-related products from sourcing products in Canada to supporting exports and managing supply chains.
+                            </p>
+                            <ul class="text-gray-700 space-y-2">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-secondary mt-1 mr-2"></i>
+                                    <span>Sourcing products in Canada</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-secondary mt-1 mr-2"></i>
+                                    <span>Export support and documentation</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-secondary mt-1 mr-2"></i>
+                                    <span>Supply chain management</span>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="bg-white p-6 rounded-lg shadow-sm">
+                            <h4 class="text-xl font-bold text-gray-900 mb-4">Partnership Benefits</h4>
+                            <p class="text-gray-700 mb-4">
+                                We build strong partnerships to help your business expand with confidence, ensuring smooth operations and on-time deliveries.
+                            </p>
+                            <div class="flex items-center mt-6">
+                                <div class="bg-secondary/20 p-3 rounded-full mr-4">
+                                    <i class="fas fa-handshake text-secondary text-2xl"></i>
+                                </div>
+                                <div>
+                                    <h5 class="font-bold text-gray-900">Reliable & Trusted</h5>
+                                    <p class="text-gray-600 text-sm">Decades of combined experience in trade services</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Contact Us</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Contact us to discover how we can support your business with GIS services, software solutions, and trade services.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+                <!-- Contact Info -->
+                <div class="lg:col-span-1">
+                    <div class="bg-white p-8 rounded-xl shadow-lg">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6">Contact Information</h3>
+                        
+                        <div class="mb-8">
+                            <h4 class="text-xl font-bold text-primary mb-4">NextDirex Solutions Inc.</h4>
+                            
+                            <div class="mb-6">
+                                <h5 class="font-bold text-gray-900 mb-2">Janaka Ratnayake</h5>
+                                <p class="text-gray-700 mb-1">Managing Executive</p>
+                                <p class="text-gray-700 mb-1">Calgary, AB, Canada</p>
+                                <p class="text-gray-700 mb-1">
+                                    <i class="fas fa-phone text-primary mr-2"></i> 403-671-7630
+                                </p>
+                                <p class="text-gray-700">
+                                    <i class="fas fa-envelope text-primary mr-2"></i> janaka@nextdirex.com
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h5 class="font-bold text-gray-900 mb-4">Social Media</h5>
+                            <div class="flex space-x-4">
+                                <a href="#" class="bg-gray-100 hover:bg-primary hover:text-white w-10 h-10 rounded-full flex items-center justify-center transition">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                                <a href="#" class="bg-gray-100 hover:bg-primary hover:text-white w-10 h-10 rounded-full flex items-center justify-center transition">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" class="bg-gray-100 hover:bg-primary hover:text-white w-10 h-10 rounded-full flex items-center justify-center transition">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div class="lg:col-span-2">
+                    <div class="bg-white p-8 rounded-xl shadow-lg">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6">Send us a Message</h3>
+                        
+                        <form id="contact-form" class="space-y-6">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="first-name" class="block text-gray-700 font-medium mb-2">First Name</label>
+                                    <input type="text" id="first-name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent" required>
+                                </div>
+                                
+                                <div>
+                                    <label for="last-name" class="block text-gray-700 font-medium mb-2">Last Name</label>
+                                    <input type="text" id="last-name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent" required>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <label for="company" class="block text-gray-700 font-medium mb-2">Company</label>
+                                <input type="text" id="company" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                            </div>
+                            
+                            <div>
+                                <label for="job-title" class="block text-gray-700 font-medium mb-2">Job Title</label>
+                                <input type="text" id="job-title" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                            </div>
+                            
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="phone" class="block text-gray-700 font-medium mb-2">Phone Number</label>
+                                    <input type="tel" id="phone" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                                </div>
+                                
+                                <div>
+                                    <label for="email" class="block text-gray-700 font-medium mb-2">Email</label>
+                                    <input type="email" id="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent" required>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <label for="message" class="block text-gray-700 font-medium mb-2">Message</label>
+                                <textarea id="message" rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent"></textarea>
+                            </div>
+                            
+                            <div class="bg-gray-50 p-5 rounded-lg">
+                                <h4 class="font-bold text-gray-900 mb-3">Request Information</h4>
+                                <p class="text-gray-700 mb-4">I would like more information about:</p>
+                                
+                                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                                    <div class="flex items-center">
+                                        <input type="checkbox" id="gis-services" class="h-5 w-5 text-primary rounded focus:ring-primary">
+                                        <label for="gis-services" class="ml-2 text-gray-700">GIS Services</label>
+                                    </div>
+                                    
+                                    <div class="flex items-center">
+                                        <input type="checkbox" id="software-solutions" class="h-5 w-5 text-primary rounded focus:ring-primary">
+                                        <label for="software-solutions" class="ml-2 text-gray-700">Software Solutions</label>
+                                    </div>
+                                    
+                                    <div class="flex items-center">
+                                        <input type="checkbox" id="trade-services" class="h-5 w-5 text-primary rounded focus:ring-primary">
+                                        <label for="trade-services" class="ml-2 text-gray-700">Trade Services</label>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <button type="submit" class="bg-primary hover:bg-blue-800 text-white font-medium py-3 px-8 rounded-lg transition duration-300 w-full md:w-auto">
+                                Submit Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-8 md:mb-0">
+                    <div class="text-2xl font-bold mb-2">
+                        <span class="text-accent">Next</span>Direx
+                    </div>
+                    <p class="text-gray-400">Calgary, Alberta, Canada</p>
+                    <p class="text-gray-400">© 2025 NextDirex Solutions Inc. All rights reserved.</p>
+                </div>
+                
+                <div class="flex flex-col md:flex-row space-y-4 md:space-y-0 md:space-x-8">
+                    <a href="#home" class="text-gray-300 hover:text-white transition">Home</a>
+                    <a href="#about" class="text-gray-300 hover:text-white transition">About Us</a>
+                    <a href="#services" class="text-gray-300 hover:text-white transition">What We Offer</a>
+                    <a href="#contact" class="text-gray-300 hover:text-white transition">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for mobile menu and form handling -->
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                // Close mobile menu if open
+                document.getElementById('mobile-menu').classList.add('hidden');
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Form submission
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const firstName = document.getElementById('first-name').value;
+            const email = document.getElementById('email').value;
+            
+            // Simple validation
+            if(firstName && email) {
+                alert(`Thank you ${firstName}! Your message has been received. We'll contact you at ${email} soon.`);
+                document.getElementById('contact-form').reset();
+            } else {
+                alert('Please fill in the required fields (First Name and Email)');
+            }
+        });
+    </script>
+</body>
+</html>
